@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Depression Assessment</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="header">
+            <h1>Depression Assessment</h1>
+        </div>
+
+        <!--Test Form-->
+
+        <div id="dep-test" class="test-body">
+            <h2>Over the last 2 weeks, how often have you been bothered by...</h2>
+
+            <form id="phq" name="phq9" onsubmit="return testSubmit()" onreset="return testReset()">
+                                       
+                <p>Little interest or pleasure in doing things</p>
+                <input type="radio" id="interest0" name="q1" value="0" required>
+                <label for="interest0">Not at all</label>        
+                <input type="radio" id="interest1" name ="q1" value="1" required>               
+                <label for="interest1">Several days</label>               
+                <input type="radio" id="interest2" name ="q1" value="2" required>              
+                <label for="interest2">More than half the days</label>            
+                <input type="radio" id="interest3" name ="q1" value="3" required>                
+                <label for="interest3">Nearly every day</label>     
+
+                <p>Feeling down, depressed, or hopeless</p>
+                <input type="radio" id="down0" name="q2" value="0" required>
+                <label for="down0">Not at all</label>
+                <input type="radio" id="down1" name="q2" value="1" required>
+                <label for="down1">Several days</label>
+                <input type="radio" id="down2" name="q2" value="2" required>
+                <label for="down2">More than half the days</label>
+                <input type="radio" id="down3" name="q2" value="3" required>
+                <label for="down3">Nearly every day</label>
+
+                <p>Trouble falling or staying asleep, or sleeping too much</p>
+                <input type="radio" id="sleep0" name="q3" value="0" required>
+                <label for="sleep0">Not at all</label>
+                <input type="radio" id="sleep1" name="q3" value="1" required>
+                <label for="sleep1">Several days</label>
+                <input type="radio" id="sleep2" name="q3" value="2" required>
+                <label for="sleep2">More than half the days</label>
+                <input type="radio" id="sleep3" name="q3" value="3" required>
+                <label for="sleep3">Nearly every day</label>
+
+                <p>Feeling tired or having little energy</p>
+                <input type="radio" id="tired0" name="q4" value="0" required>
+                <label for="tired0">Not at all</label>
+                <input type="radio" id="tired1" name="q4" value="1" required>
+                <label for="tired1">Several days</label>
+                <input type="radio" id="tired2" name="q4" value="2" required>
+                <label for="tired2">More than half the days</label>
+                <input type="radio" id="tired3" name="q4" value="3" required>
+                <label for="tired3">Nearly every day</label>
+
+                <p>Poor appetite or overeating</p>
+                <input type="radio" id="appetite0" name="q5" value="0" required>
+                <label for="appetite0">Not at all</label>
+                <input type="radio" id="appetite1" name="q5" value="1" required>
+                <label for="appetite1">Several days</label>
+                <input type="radio" id="appetite2" name="q5" value="2" required>
+                <label for="appetite2">More than half the days</label>
+                <input type="radio" id="appetite3" name="q5" value="3" required>
+                <label for="appetite3">Nearly every day</label>
+
+                <p>Feeling bad about yourself - or that you are
+                a failure or have let yourself or your family down</p>
+                <input type="radio" id="bad0" name="q6" value="0" required>
+                <label for="bad0">Not at all</label>
+                <input type="radio" id="bad1" name="q6" value="1" required>
+                <label for="bad1">Several days</label>
+                <input type="radio" id="bad2" name="q6" value="2" required>
+                <label for="bad2">More than half the days</label>
+                <input type="radio" id="bad3" name="q6" value="3" required>
+                <label for="bad3">Nearly every day</label>
+
+                <p>Trouble concentrating on things, such as
+                    reading the newspaper or watching television</p>
+                <input type="radio" id="concentrate0" name="q7" value="0" required>
+                <label for="concentrate0">Not at all</label>
+                <input type="radio" id="concentrate1" name="q7" value="1" required>
+                <label for="concentrate1">Several days</label>
+                <input type="radio" id="concentrate2" name="q7" value="2" required>
+                <label for="concentrate2">More than half the days</label>
+                <input type="radio" id="concentrate3" name="q7" value="3" required>
+                <label for="concentrate3">Nearly every day</label>
+
+                <p>Moving or speaking so slowly that other people
+                could have noticed? <br> Or so fidgety or restless that you
+                have been moving a lot more than usual?</p>
+                <input type="radio" id="move0" name="q8" value="0" required>
+                <label for="move0">Not at all</label>
+                <input type="radio" id="move1" name="q8" value="1" required>
+                <label for="move1">Several days</label>
+                <input type="radio" id="move2" name="q8" value="2" required>
+                <label for="move2">More than half the days</label>
+                <input type="radio" id="move3" name="q8" value="3" required>
+                <label for="move3">Nearly every day</label>
+
+                <p>Thoughts that you would be better off dead, or
+                thoughts of hurting yourself in some way?</p>
+                <input type="radio" id="dead0" name="q9" value="0" required>
+                <label for="dead0">Not at all</label>
+                <input type="radio" id="dead1" name="q9" value="1" required>
+                <label for="dead1">Several days</label>
+                <input type="radio" id="dead2" name="q9" value="2" required>
+                <label for="dead2">More than half the days</label>
+                <input type="radio" id="dead3" name="q9" value="3" required>
+                <label for="dead3">Nearly every day</label> 
+
+                <br>
+                <button type="submit">Submit</button>
+                <button type="reset">Clear</button>
+            </form>  
+        </div>
+
+        <!--display Results-->
+        <div id="results" class="results">
+            <h2>Results</h2> 
+            <div id="test-results" class="test-results">   
+            </div>
+        </div>
+
+        <!--Resources section-->
+        <div id="dep-resources" class="resources">
+            <h3>National Suicide and Crisis Lifeline</h3>
+            <p>Call or Text 988</p>
+            <h3>Learn more about depression</h3>
+            <a href="https://www.nami.org/types-of-conditions/depression/" target="_blank">
+                Major Depressive Disorder
+            </a>
+            <a href="https://www.helpguide.org/mental-health/depression/coping-with-depression" target="_blank">
+                Coping with Depression
+            </a>
+        </div>
+
+
+        <script src="script.js"></script>
+    </body>
+</html>
